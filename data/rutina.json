@@ -1,0 +1,167 @@
+{
+  "programa": {
+    "nombre": "Rutina de ejemplo",
+    "objetivo": "Ganar fuerza y masa muscular en casa.",
+    "diasPorSemana": 3,
+    "ordenSemanal": [ "A", "B" ],
+    "duracionMin": "40-50",
+    "descansoSeg": 90,
+    "arranque": { "semanas": 2, "series": 2, "duracionMin": "25-35" },
+    "duracionBloqueRango": "8-12",
+    "descarga": { "sesionesBajando": 2 },
+    "fechaInicio": null,
+    "equipo": {
+      "discosLb": [
+        { "lb": 10, "cantidad": 4 },
+        { "lb": 5, "cantidad": 4 },
+        { "lb": 2.5, "cantidad": 4 }
+      ],
+      "barraKg": 2,
+      "maximoPorManoKg": null,
+      "escalonesDosMancuernas": [
+        {
+          "lbPorLado": 2.5,
+          "kg": 4.3,
+          "mancuerna1": [ 2.5 ],
+          "mancuerna2": [ 2.5 ]
+        },
+        {
+          "lbPorLado": 5,
+          "kg": 6.5,
+          "mancuerna1": [ 5 ],
+          "mancuerna2": [ 5 ]
+        },
+        {
+          "lbPorLado": 7.5,
+          "kg": 8.8,
+          "mancuerna1": [ 5, 2.5 ],
+          "mancuerna2": [ 5, 2.5 ]
+        },
+        {
+          "lbPorLado": 10,
+          "kg": 11.1,
+          "mancuerna1": [ 10 ],
+          "mancuerna2": [ 10 ]
+        },
+        {
+          "lbPorLado": 12.5,
+          "kg": 13.3,
+          "mancuerna1": [ 10, 2.5 ],
+          "mancuerna2": [ 10, 2.5 ]
+        },
+        {
+          "lbPorLado": 15,
+          "kg": 15.6,
+          "mancuerna1": [ 10, 5 ],
+          "mancuerna2": [ 10, 5 ]
+        },
+        {
+          "lbPorLado": 17.5,
+          "kg": 17.9,
+          "mancuerna1": [ 10, 5, 2.5 ],
+          "mancuerna2": [ 10, 5, 2.5 ]
+        }
+      ],
+      "escalonesUnaMancuerna": [
+        {
+          "lbPorLado": 2.5,
+          "kg": 4.3,
+          "discos": [ 2.5 ]
+        },
+        {
+          "lbPorLado": 5,
+          "kg": 6.5,
+          "discos": [ 5 ]
+        },
+        {
+          "lbPorLado": 7.5,
+          "kg": 8.8,
+          "discos": [ 5, 2.5 ]
+        },
+        {
+          "lbPorLado": 10,
+          "kg": 11.1,
+          "discos": [ 10 ]
+        },
+        {
+          "lbPorLado": 12.5,
+          "kg": 13.3,
+          "discos": [ 10, 2.5 ]
+        },
+        {
+          "lbPorLado": 15,
+          "kg": 15.6,
+          "discos": [ 10, 5 ]
+        },
+        {
+          "lbPorLado": 17.5,
+          "kg": 17.9,
+          "discos": [ 10, 5, 2.5 ]
+        },
+        {
+          "lbPorLado": 20,
+          "kg": 20.1,
+          "discos": [ 10, 10 ]
+        },
+        {
+          "lbPorLado": 22.5,
+          "kg": 22.4,
+          "discos": [ 10, 10, 2.5 ]
+        },
+        {
+          "lbPorLado": 25,
+          "kg": 24.7,
+          "discos": [ 10, 10, 5 ]
+        }
+      ]
+    },
+    "techoMancuernaKg": 17.9,
+    "techoUnaMancuernaKg": 24.7
+  },
+  "dias": [
+    {
+      "id": "A",
+      "superseries": [
+        {
+          "grupo": "A",
+          "ejercicios": [
+            { "exerciseId": "sentadilla-goblet", "series": 3, "repMin": 8, "repMax": 15, "cargaKgMin": 6.5, "rpe": "7-8", "tempo": "3-0-1", "unaMancuerna": true },
+            { "exerciseId": "press-piso", "series": 3, "repMin": 8, "repMax": 15, "cargaKgMin": 6.5, "rpe": "7-8", "tempo": "2-1-1", "unaMancuerna": false }
+          ]
+        },
+        {
+          "grupo": "B",
+          "ejercicios": [
+            { "exerciseId": "peso-muerto-rumano", "series": 3, "repMin": 8, "repMax": 15, "cargaKgMin": 6.5, "rpe": "7-8", "tempo": "3-0-1", "unaMancuerna": false },
+            { "exerciseId": "curl-biceps", "series": 3, "repMin": 8, "repMax": 15, "cargaKgMin": 4.3, "rpe": "8-9", "tempo": "2-0-1", "unaMancuerna": false }
+          ]
+        }
+      ],
+      "cierre": [
+        { "exerciseId": "plancha-frontal", "series": 3, "tiempoSeg": "20-45", "unaMancuerna": false }
+      ]
+    },
+    {
+      "id": "B",
+      "superseries": [
+        {
+          "grupo": "A",
+          "ejercicios": [
+            { "exerciseId": "zancada-inversa", "series": 3, "repMin": 8, "repMax": 12, "cargaKgMin": 0, "rpe": "7-8", "tempo": "2-0-1", "porLado": true, "unaMancuerna": false },
+            { "exerciseId": "remo-una-mano", "series": 3, "repMin": 8, "repMax": 15, "cargaKgMin": 6.5, "rpe": "7-8", "tempo": "2-1-1", "porLado": true, "unaMancuerna": true }
+          ]
+        },
+        {
+          "grupo": "B",
+          "ejercicios": [
+            { "exerciseId": "press-militar-pie", "series": 3, "repMin": 8, "repMax": 12, "cargaKgMin": 4.3, "rpe": "7-8", "tempo": "2-0-1", "unaMancuerna": false },
+            { "exerciseId": "puente-gluteo", "series": 3, "repMin": 10, "repMax": 20, "cargaKgMin": 6.5, "rpe": "7-8", "tempo": "2-1-1", "unaMancuerna": true }
+          ]
+        }
+      ],
+      "cierre": [
+        { "exerciseId": "elevacion-talones-pie", "series": 3, "repMin": 12, "repMax": 20, "cargaKgMin": 0, "rpe": "8-9", "tempo": "2-1-2", "unaMancuerna": false }
+      ]
+    }
+  ]
+}

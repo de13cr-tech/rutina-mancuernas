@@ -1,0 +1,18 @@
+{
+  // Publica la web en Cloudflare. Pasos en LEEME.md.
+  "name": "rutina",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  // La dirección queda como rutina.<tu-cuenta>.workers.dev. Para usar un dominio tuyo que ya esté en Cloudflare,
+  // poné "workers_dev" en false y agregá: "routes": [{ "pattern": "rutina.tudominio.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": { "command": "node preparar.mjs" },
+  "assets": { "directory": "./publico", "binding": "ASSETS", "run_worker_first": true },
+  // Cambiá PENDIENTE por el database_id que devuelve "npx wrangler d1 create rutina".
+  "d1_databases": [{ "binding": "DB", "database_name": "rutina", "database_id": "PENDIENTE" }],
+  // ABIERTA "si": la web se ve sin iniciar sesión; el registro de entrenamiento no.
+  // Para cerrarla, poner "no" y completar los otros tres; mientras estén vacíos no entra nadie con el correo.
+  "vars": { "ABIERTA": "si", "TEAM_DOMAIN": "", "POLICY_AUD": "", "CORREO": "" },
+  "observability": { "enabled": true }
+}
